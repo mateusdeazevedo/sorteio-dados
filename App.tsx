@@ -1,3 +1,5 @@
+// Integrantes: Mateus De Azevedo Alves e João Pedro Ribeiro
+
 import React, { useState } from 'react';
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View, Image, TouchableOpacity } from 'react-native';
